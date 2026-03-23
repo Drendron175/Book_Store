@@ -1,0 +1,35 @@
+@model List<Book_Store.Models.SanPham>
+
+<div class="container mt-4">
+    <h2 class="text-primary mb-4 text-center">📚 Danh sách sản phẩm</h2>
+
+    <div class="row">
+        @foreach (var item in Model ?? new List<Book_Store.Models.SanPham>())
+        {
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+
+                    <img src="~/images/@item.HinhAnh"
+                         class="card-img-top"
+                         alt="@item.TenSP"
+                         onerror="this.src='/images/default.jpg'" />
+
+                    <div class="card-body text-center">
+                        <h6>@item.TenSP</h6>
+
+                        <p class="text-danger fw-bold">
+                            @item.GiaSanPham.ToString("N0") VNĐ
+                        </p>
+
+                        <p class="text-muted">Còn: @item.SLSanPham</p>
+
+                        <a href="#" class="btn btn-primary btn-sm">
+                            🛒 Thêm vào giỏ
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        }
+    </div>
+</div>

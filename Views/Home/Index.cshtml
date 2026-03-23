@@ -1,0 +1,95 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<!-- BANNER -->
+<div class="container mt-3">
+    <div class="row g-3">
+
+        <div class="col-md-8">
+            <div class="banner-hover">
+                <img src="~/images/banner1.jpeg" class="img-fluid rounded banner-left" />
+            </div>
+        </div>
+
+        <div class="col-md-4 d-flex flex-column gap-3">
+            <div class="banner-hover">
+                <img src="~/images/banner2.jpg" class="img-fluid rounded banner-right" />
+            </div>
+            <div class="banner-hover">
+                <img src="~/images/banner3.jpg" class="img-fluid rounded banner-right" />
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- DANH MỤC -->
+<div class="container mt-4">
+    <div class="row text-center">
+
+        <div class="col-md-2">
+            <img src="~/images/icon-book.jpg" width="40"><br />
+            Sách mới
+        </div>
+
+        <div class="col-md-2">
+            <img src="~/images/icon-sale.jpg" width="40"><br />
+            Hot
+        </div>
+
+        <div class="col-md-2">
+            <img src="~/images/icon-sale.jpg" width="40"><br />
+            Sale
+        </div>
+
+        <div class="col-md-2">
+            <img src="~/images/icon-gift.jpg" width="40"><br />
+            Quà tặng
+        </div>
+
+        <div class="col-md-2">
+            <img src="~/images/icon-vpp.jpg" width="40"><br />
+            VPP
+        </div>
+
+        <div class="col-md-2">
+            <img src="~/images/icon-order.jpg" width="40"><br />
+            Đơn hàng
+        </div>
+
+    </div>
+</div>
+
+<!-- SẢN PHẨM -->
+<div class="container mt-5">
+    <h4>Sản phẩm nổi bật</h4>
+
+    <div class="row">
+        @{
+            var images = new[] { "book1.jpg", "book2.jpg", "book3.jpg", "book4.jpg" };
+        }
+
+        @for (int i = 0; i < 8; i++)
+        {
+            <div class="col-md-3 mb-4">
+                <div class="card product-hover">
+
+                    <img src="~/images/@images[i % 4]" class="card-img-top product-img" />
+
+                    <div class="card-body text-center">
+                        <h6>Sách mẫu @i</h6>
+                        <p class="text-danger">100.000đ</p>
+
+                        <!-- NÚT MUA -->
+                        <a href="@Url.Action("AddToCart", "Cart", new { id = i })"
+                           class="btn btn-primary w-100">
+                            Mua
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

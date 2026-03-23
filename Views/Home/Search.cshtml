@@ -1,0 +1,40 @@
+@model List<Book_Store.Models.SanPham>
+
+@{
+    ViewData["Title"] = "Tìm kiếm";
+}
+
+<h3>Kết quả tìm kiếm: "@ViewBag.Keyword"</h3>
+
+@if (!Model.Any())
+{
+    <p>Không tìm thấy sản phẩm nào 😢</p>
+}
+else
+{
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+<img src="~/images/@item.HinhAnh"
+     class="card-img-top product-img"
+     alt="@item.TenSP"
+     onerror="this.src='/images/default.jpg'" />
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h6>@item.TenSP</h6>
+
+                        <p class="text-danger fw-bold">
+                            @item.GiaSanPham.ToString("N0") đ
+                        </p>
+
+                        <a href="#" class="btn btn-primary mt-auto">Mua</a>
+
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

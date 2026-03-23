@@ -1,0 +1,23 @@
+@model List<Book_Store.Models.KHO>
+
+<h2 class="mt-4">Danh sách Kho</h2>
+
+<table class="table table-bordered table-hover mt-3">
+    <thead class="table-dark">
+        <tr>
+            <th>Mã Kho</th>
+            <th>Tên Kho</th>
+            <th>Địa Chỉ</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model)
+{
+        <tr>
+            <td>@item.MaKho</td>
+            <td>@item.TenKho</td>
+            <td>@item.DiaChi</td>
+        </tr>
+}
+    </tbody>
+</table>
