@@ -1,24 +1,80 @@
 @model List<Book_Store.Models.CartItem>
 
-<h2>Giỏ hàng</h2>
+<div class="container mt-4">
+    <h2 class="mb-4">🛒 Giỏ hàng</h2>
 
-<table class="table">
-    <tr>
-        <th>Tên SP</th>
-        <th>Số lượng</th>
-        <th>Giá</th>
-        <th></th>
-    </tr>
-
-    @foreach (var item in Model)
+    @if (Model.Count == 0)
     {
-        <tr>
-            <td>@item.TenSP</td>
-            <td>@item.SoLuong</td>
-            <td>@item.Gia</td>
-            <td>
-                <a href="@Url.Action("Remove", "Cart", new { id = item.Id })">Xóa</a>
-            </td>
-        </tr>
+        <div class="alert alert-warning">
+            Giỏ hàng trống!
+        </div>
     }
-</table>
+    else
+    {
+        <table class="table table-bordered text-center align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>Tên sản phẩm</th>
+                    <th>Giá</th>
+                    <th>Số lượng</th>
+                    <th>Tổng</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.SanPham.TenSP</td>
+
+                        <td class="text-danger">
+                            @item.SanPham.Gia.ToString("N0") đ
+                        </td>
+
+                        <td>
+                            <a asp-action="Decrease" asp-route-id="@item.SanPham.MaSP" class="btn btn-sm btn-outline-secondary">-</a>
+
+                            <span class="mx-2">@item.SoLuong</span>
+
+                            <a asp-action="Increase" asp-route-id="@item.SanPham.MaSP" class="btn btn-sm btn-outline-secondary">+</a>
+                        </td>
+
+                        <td class="fw-bold">
+                            @(item.SoLuong * item.SanPham.Gia) đ
+                        </td>
+
+                        <td>
+                            <a asp-action="Remove"
+                               asp-route-id="@item.SanPham.MaSP"
+                               class="btn btn-danger btn-sm">
+                                Xóa
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <!-- 💰 Tổng tiền -->
+        <div class="text-end">
+            <h4>
+                Tổng tiền:
+                <span class="text-danger">
+                    @Model.Sum(x => x.SoLuong * x.SanPham.Gia).ToString("N0") đ
+                </span>
+            </h4>
+        </div>
+
+        <!-- 💳 Nút -->
+        <div class="d-flex justify-content-between mt-3">
+            <a href="/Home" class="btn btn-secondary">
+                ← Tiếp tục mua
+            </a>
+
+            <a asp-action="Checkout" class="btn btn-success">
+                Thanh toán 💳
+            </a>
+        </div>
+    }
+</div>

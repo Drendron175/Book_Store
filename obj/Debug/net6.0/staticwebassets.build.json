@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "kBoLGVKNgMWK+9wSekax3fqz2LUVAJ5ZOGPjc5ZQ2hU=",
+  "Hash": "EGLShYu7LZf+AOCdZKucWX20Hvud6I5CSUePfcXlums=",
   "Source": "Book_Store",
   "BasePath": "_content/Book_Store",
   "Mode": "Default",
@@ -576,6 +576,40 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\icon-vpp.jpg"
+    },
+    {
+      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\photo-1512820790803-83ca734da794.jpg",
+      "SourceId": "Book_Store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "BasePath": "_content/Book_Store",
+      "RelativePath": "images/photo-1512820790803-83ca734da794.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\photo-1512820790803-83ca734da794.jpg"
+    },
+    {
+      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\photo-1524995997946-a1c2e315a42f.jpg",
+      "SourceId": "Book_Store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "BasePath": "_content/Book_Store",
+      "RelativePath": "images/photo-1524995997946-a1c2e315a42f.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\photo-1524995997946-a1c2e315a42f.jpg"
     },
     {
       "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery1.jpg",

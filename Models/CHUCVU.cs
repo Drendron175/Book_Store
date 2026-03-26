@@ -4,9 +4,11 @@ namespace Book_Store.Models
 {
     public class CHUCVU
     {
-        [Key]
-        public string MaCV { get; set; }
+        public int Id { get; set; }
 
-        public string TenChucVu { get; set; }
+        [Required]
+public string? HoTen { get; set; }
+public string Email { get; set; } = "";
+public string Password { get; set; } = "";
     }
 }

@@ -87,3 +87,9 @@ D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\obj\Debug\net6
 D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\obj\Debug\net6.0\Book_Store.csproj.CopyComplete
 D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\obj\Debug\net6.0\Book_Store.genruntimeconfig.cache
 D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\bin\Debug\net6.0\System.Data.SqlClient.dll
+D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+D:\Book_Store\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll

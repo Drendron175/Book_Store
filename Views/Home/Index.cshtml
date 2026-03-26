@@ -1,4 +1,6 @@
-﻿@{
+﻿@model List<Book_Store.Models.SanPham>
+
+@{
     ViewData["Title"] = "Trang chủ";
 }
 
@@ -63,33 +65,47 @@
 
 <!-- SẢN PHẨM -->
 <div class="container mt-5">
-    <h4>Sản phẩm nổi bật</h4>
+
+    @if (Context.Session.GetInt32("MaKH") == null)
+    {
+        <h4>🔥 Sách bán chạy</h4>
+    }
+    else
+    {
+        <h4>🔥 Sách bán chạy</h4> <!-- đã bỏ gợi ý -->
+    }
 
     <div class="row">
-        @{
-            var images = new[] { "book1.jpg", "book2.jpg", "book3.jpg", "book4.jpg" };
-        }
-
-        @for (int i = 0; i < 8; i++)
+        @foreach (var item in Model)
         {
             <div class="col-md-3 mb-4">
                 <div class="card product-hover">
 
-                    <img src="~/images/@images[i % 4]" class="card-img-top product-img" />
+                    <img src="~/images/@(item.HinhAnh ?? "default.jpg")"
+                         class="card-img-top product-img"
+                         onerror="this.src='/images/default.jpg'" />
 
                     <div class="card-body text-center">
-                        <h6>Sách mẫu @i</h6>
-                        <p class="text-danger">100.000đ</p>
+                        <h6>@(item.TenSP ?? "Không có tên")</h6>
 
-                        <!-- NÚT MUA -->
-                        <a href="@Url.Action("AddToCart", "Cart", new { id = i })"
+                        <p class="text-danger">
+                            @String.Format("{0:N0}", item.Gia) đ
+                        </p>
+
+                        <a href="@Url.Action("AddToCart", "Cart", new { id = item.MaSP })"
                            class="btn btn-primary w-100">
-                            Mua
+                            Thêm vào giỏ hàng
                         </a>
-
                     </div>
                 </div>
             </div>
         }
     </div>
 </div>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"]
+    </div>
+}

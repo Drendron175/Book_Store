@@ -1,4 +1,6 @@
 ﻿@using Book_Store.Models
+@using Microsoft.AspNetCore.Http
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -11,11 +13,15 @@
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- CSS (THÊM ?v=2 để tránh cache) -->
+    <!-- CSS -->
     <link rel="stylesheet" href="~/css/site.css?v=2" />
 </head>
 
 <body>
+
+@{
+    var user = Context.Session.GetString("UserEmail");
+}
 
 <!-- HEADER -->
 <div class="bg-primary text-white p-3">
@@ -32,7 +38,17 @@
 
         <div>
             <a href="tel:19006656" class="text-white me-3">📞 19006656</a>
-            <a href="/Account/Login" class="text-white me-3">👤 Đăng nhập</a>
+
+            @* 👇 LOGIC LOGIN / LOGOUT *@
+            @if (user == null)
+            {
+                <a href="/Account/Login" class="text-white me-3">👤 Đăng nhập</a>
+            }
+            else
+            {
+                <a href="/Account/Logout" class="text-white me-3">👤 Đăng xuất</a>
+            }
+
             <a href="/Cart" class="text-white">🛒</a>
         </div>
 
@@ -55,7 +71,7 @@
     @RenderBody()
 </main>
 
-<!-- FOOTER ĐEN -->
+<!-- FOOTER -->
 <footer class="footer-psn">
     <div class="container">
         <div class="row">

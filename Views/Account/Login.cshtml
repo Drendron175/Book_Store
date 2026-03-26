@@ -1,10 +1,50 @@
-<h2>Đăng nhập</h2>
+@{
+    ViewData["Title"] = "Đăng nhập";
+}
 
-<form method="post">
-    <input type="text" name="email" placeholder="Email" class="form-control" />
-    <input type="password" name="password" placeholder="Password" class="form-control mt-2" />
+<div class="login-container">
+    <div class="box">
+        <h2>Đăng nhập</h2>
 
-    <button type="submit" class="btn btn-primary mt-2">Đăng nhập</button>
+        <form method="post" asp-action="Login" asp-controller="Account">
+            <input type="text" name="email" placeholder="Email" required />
+            <input type="password" name="password" placeholder="Mật khẩu" required />
 
-    <p class="text-danger">@ViewBag.Error</p>
-</form>
+            <button type="submit">Đăng nhập</button>
+        </form>
+
+        <p class="text-danger">@ViewBag.Error</p>
+
+        <p>Chưa có tài khoản? <a href="/Account/Register">Đăng ký</a></p>
+    </div>
+</div>
+
+<style>
+.login-container {
+    background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794') no-repeat center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+}
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+}
+</style>

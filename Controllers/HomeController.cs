@@ -14,37 +14,21 @@ namespace Book_Store.Controllers
             _context = context;
         }
 
-        public IActionResult Index()
-        {
-            // Lấy danh mục (L1, L2, L3...)
-            ViewBag.Categories = _context.SanPhams
-                .Select(x => x.LoaiSanPham)
-                .Distinct()
-                .ToList();
+        // ================== TRANG CHỦ ==================
 
-            return View(_context.SanPhams.ToList());
-        }
 
+        // ================== DANH MỤC ==================
         public IActionResult Category(string id)
         {
-            if (id.StartsWith("L0"))
-            {
-                id = "L" + int.Parse(id.Substring(2));
-            }
-
-            var data = _context.SanPhams
-                .Where(sp => sp.LoaiSanPham == id)
-                .ToList();
-
+            var data = _context.SanPhams.ToList();
             return View(data);
         }
 
+        // ================== SEARCH ==================
         public IActionResult Search(string keyword)
         {
             if (string.IsNullOrEmpty(keyword))
-            {
                 return View(new List<SanPham>());
-            }
 
             var result = _context.SanPhams
                 .Where(sp => sp.TenSP.ToLower().Contains(keyword.ToLower()))
@@ -53,5 +37,14 @@ namespace Book_Store.Controllers
             ViewBag.Keyword = keyword;
             return View(result);
         }
+        public IActionResult Index()
+{
+    var list = _context.SanPhams
+                .OrderByDescending(x => x.SLSanPham)
+                .Take(8)
+                .ToList();
+
+    return View(list);
+}
     }
 }

@@ -1,0 +1,57 @@
+@model Book_Store.Models.KHACHHANG
+
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+
+<div class="register-container">
+    <div class="box">
+        <h2>Đăng ký</h2>
+
+        <form method="post">
+            <input asp-for="HoTen" placeholder="Họ tên" required />
+            
+            <!-- 👇 THÊM DÒNG NÀY -->
+            <input asp-for="SDT" placeholder="Số điện thoại" required />
+
+            <input asp-for="Email" placeholder="Email" required />
+            <input asp-for="Password" type="password" placeholder="Mật khẩu" required />
+
+            <button type="submit">Đăng ký</button>
+        </form>
+
+        <p class="text-danger">@ViewBag.Error</p>
+
+        <p>Đã có tài khoản? <a href="/Account/Login">Đăng nhập</a></p>
+    </div>
+</div>
+
+<style>
+.register-container {
+    background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') no-repeat center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+}
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+}
+</style>
