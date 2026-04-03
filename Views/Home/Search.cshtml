@@ -4,41 +4,43 @@
     ViewData["Title"] = "Tìm kiếm";
 }
 
-<h3>Kết quả tìm kiếm: "@ViewBag.Keyword"</h3>
+<section class="catalog-hero">
+    <div>
+        <span class="section-kicker">Tim kiem</span>
+        <h1>Ket qua cho "@ViewBag.Keyword"</h1>
+        <p>Nhung ket qua gan nhat trong cua hang, hien thi theo dang ke san pham de de so sanh gia va them nhanh vao gio.</p>
+    </div>
+</section>
 
 @if (!Model.Any())
 {
-    <p>Không tìm thấy sản phẩm nào 😢</p>
+    <div class="empty-state">
+        <h3>Khong tim thay san pham phu hop</h3>
+        <p>Thu doi tu khoa ngan hon, ten tac gia hoac ten danh muc.</p>
+    </div>
 }
 else
 {
-    <div class="row">
+    <div class="row g-4">
         @foreach (var item in Model)
         {
-            <div class="col-md-3 mb-4">
-                <div class="card h-100">
-
-                    <img src="~/images/@item.HinhAnh"
-                         class="card-img-top product-img"
-                         alt="@item.TenSP"
-                         onerror="this.src='/images/default.jpg'" />
-
-                    <div class="card-body d-flex flex-column">
-
-                        <h6>@item.TenSP</h6>
-
-                        <!-- ✅ FIX Ở ĐÂY -->
-                        <p class="text-danger fw-bold">
-                            @item.Gia.ToString("N0") đ
-                        </p>
-
-                        <a href="@Url.Action("AddToCart", "Cart", new { id = item.MaSP })"
-                           class="btn btn-primary mt-auto">
-                            Thêm vào giỏ hàng
-                        </a>
-
+            <div class="col-sm-6 col-lg-3">
+                <article class="product-card">
+                    <div class="product-cover">
+                        <img src="~/images/@(item.HinhAnh ?? "book3.jpg")"
+                             class="product-img"
+                             alt="@item.TenSP"
+                             onerror="this.src='/images/book3.jpg'" />
                     </div>
-                </div>
+                    <div class="product-content">
+                        <p class="product-meta">Ket qua phu hop</p>
+                        <h3>@item.TenSP</h3>
+                        <p class="product-price">@item.Gia.ToString("N0") đ</p>
+                        <a href="@Url.Action("AddToCart", "Cart", new { id = item.MaSP })" class="btn btn-warm w-100">
+                            Them vao gio
+                        </a>
+                    </div>
+                </article>
             </div>
         }
     </div>

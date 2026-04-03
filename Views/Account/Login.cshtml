@@ -2,49 +2,37 @@
     ViewData["Title"] = "Đăng nhập";
 }
 
-<div class="login-container">
-    <div class="box">
-        <h2>Đăng nhập</h2>
+<section class="auth-shell">
+    <div class="auth-card">
+        <span class="section-kicker">Tai khoan</span>
+        <h1>Dang nhap bang so dien thoai</h1>
+        <p>He thong hien tai dang dang nhap theo du lieu thuc trong bang KHACHHANG, vi vay ban chi can nhap so dien thoai da dang ky.</p>
 
-        <form method="post" asp-action="Login" asp-controller="Account">
-            <input type="text" name="email" placeholder="Email" required />
-            <input type="password" name="password" placeholder="Mật khẩu" required />
+        <form method="post" asp-action="Login" asp-controller="Account" class="auth-form">
+            <label for="sdt">Số điện thoại</label>
+            <input id="sdt" type="text" name="sdt" placeholder="Nhap so dien thoai da dang ky" required />
 
-            <button type="submit">Đăng nhập</button>
+            <button type="submit" class="btn btn-warm w-100">Đăng nhập</button>
         </form>
 
-        <p class="text-danger">@ViewBag.Error</p>
+        @if (!string.IsNullOrWhiteSpace(ViewBag.Error))
+        {
+            <p class="auth-error">@ViewBag.Error</p>
+        }
 
-        <p>Chưa có tài khoản? <a href="/Account/Register">Đăng ký</a></p>
+        @if (TempData["Success"] != null)
+        {
+            <p class="text-success mt-3">@TempData["Success"]</p>
+        }
+
+        <p class="auth-switch">Chua co tai khoan? <a href="/Account/Register">Dang ky ngay</a></p>
     </div>
-</div>
 
-<style>
-.login-container {
-    background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794') no-repeat center;
-    background-size: cover;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.box {
-    background: white;
-    padding: 40px;
-    border-radius: 15px;
-    width: 350px;
-    text-align: center;
-}
-input {
-    width: 100%;
-    margin: 10px 0;
-    padding: 10px;
-}
-button {
-    width: 100%;
-    padding: 10px;
-    background: #007bff;
-    color: white;
-    border: none;
-}
-</style>
+    <div class="auth-visual">
+        <img src="~/images/photo-1512820790803-83ca734da794.jpg" alt="Khong gian sach" />
+        <div class="auth-visual-copy">
+            <span>Khong gian doc sach</span>
+            <strong>Dang nhap nhanh bang so dien thoai de tiep tuc mua sam.</strong>
+        </div>
+    </div>
+</section>

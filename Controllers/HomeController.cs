@@ -20,8 +20,21 @@ namespace Book_Store.Controllers
         // ================== DANH MỤC ==================
         public IActionResult Category(string id)
         {
-            var data = _context.SanPhams.ToList();
-            return View(data);
+            var data = _context.SanPhams.AsQueryable();
+
+            if (!string.IsNullOrWhiteSpace(id))
+            {
+                data = data.Where(sp => sp.MaLoaiSP == id);
+            }
+
+            var categoryName = _context.LOAISANPHAM
+                .Where(x => x.MaLoaiSP == id)
+                .Select(x => x.TenLoai)
+                .FirstOrDefault();
+
+            ViewBag.CategoryId = id;
+            ViewBag.CategoryName = string.IsNullOrWhiteSpace(categoryName) ? "Tất cả sản phẩm" : categoryName;
+            return View(data.ToList());
         }
 
         // ================== SEARCH ==================

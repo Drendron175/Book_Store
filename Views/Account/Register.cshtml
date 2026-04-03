@@ -4,54 +4,42 @@
     ViewData["Title"] = "Đăng ký";
 }
 
-<div class="register-container">
-    <div class="box">
-        <h2>Đăng ký</h2>
+<section class="auth-shell">
+    <div class="auth-card">
+        <span class="section-kicker">Thanh vien moi</span>
+        <h1>Tao tai khoan de mua sach va luu thong tin dat hang</h1>
+        <p>Form duoc lam gon lai theo cung mot phong cach voi trang chu de toan bo trai nghiem lien mach hon.</p>
 
-        <form method="post">
-            <input asp-for="HoTen" placeholder="Họ tên" required />
-            
-            <!-- 👇 THÊM DÒNG NÀY -->
-            <input asp-for="SDT" placeholder="Số điện thoại" required />
+        <form method="post" class="auth-form">
+            <label asp-for="HoTen">Họ tên</label>
+            <input asp-for="HoTen" placeholder="Nguyen Van A" required />
 
-            <input asp-for="Email" placeholder="Email" required />
-            <input asp-for="Password" type="password" placeholder="Mật khẩu" required />
+            <label asp-for="SDT">Số điện thoại</label>
+            <input asp-for="SDT" placeholder="09xxxxxxxx" required />
 
-            <button type="submit">Đăng ký</button>
+            <label asp-for="DiaChi">Địa chỉ</label>
+            <input asp-for="DiaChi" placeholder="Quan, thanh pho" />
+
+            <p class="auth-note">
+                He thong hien dang luu thong tin khach hang co ban. Phan tai khoan dang nhap se bo sung sau khi CSDL co cot phu hop.
+            </p>
+
+            <button type="submit" class="btn btn-warm w-100">Tao ho so khach hang</button>
         </form>
 
-        <p class="text-danger">@ViewBag.Error</p>
+        @if (!string.IsNullOrWhiteSpace(ViewBag.Error))
+        {
+            <p class="auth-error">@ViewBag.Error</p>
+        }
 
-        <p>Đã có tài khoản? <a href="/Account/Login">Đăng nhập</a></p>
+        <p class="auth-switch">Da co tai khoan? <a href="/Account/Login">Dang nhap</a></p>
     </div>
-</div>
 
-<style>
-.register-container {
-    background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') no-repeat center;
-    background-size: cover;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.box {
-    background: white;
-    padding: 40px;
-    border-radius: 15px;
-    width: 350px;
-    text-align: center;
-}
-input {
-    width: 100%;
-    margin: 10px 0;
-    padding: 10px;
-}
-button {
-    width: 100%;
-    padding: 10px;
-    background: #28a745;
-    color: white;
-    border: none;
-}
-</style>
+    <div class="auth-visual">
+        <img src="~/images/photo-1524995997946-a1c2e315a42f.jpg" alt="Goc sach va qua tang" />
+        <div class="auth-visual-copy">
+            <span>Hoi vien nha sach</span>
+            <strong>Dang ky de mua nhanh hon cho nhung lan ghe lai sau nay.</strong>
+        </div>
+    </div>
+</section>

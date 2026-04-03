@@ -1,14 +1,19 @@
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Book_Store.Models
 {
+    [Table("CHUCVU")]
     public class CHUCVU
     {
-        public int Id { get; set; }
+        [Key]
+        [StringLength(10)]
+        public string MaCV { get; set; } = string.Empty;
 
         [Required]
-public string? HoTen { get; set; }
-public string Email { get; set; } = "";
-public string Password { get; set; } = "";
+        [StringLength(100)]
+        public string TenChucVu { get; set; } = string.Empty;
+
+        public ICollection<NHANVIEN> NHANVIENs { get; set; } = new List<NHANVIEN>();
     }
 }

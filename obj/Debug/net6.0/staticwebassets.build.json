@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "EGLShYu7LZf+AOCdZKucWX20Hvud6I5CSUePfcXlums=",
+  "Hash": "M08qipEw5ra5vdHuyQu2ZIGQyM+HAHY8+LOBMSBHUvU=",
   "Source": "Book_Store",
   "BasePath": "_content/Book_Store",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "Book_Store\\wwwroot",
       "Source": "Book_Store",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\obj\\Debug\\net6.0\\scopedcss\\bundle\\Book_Store.styles.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\obj\\Debug\\net6.0\\scopedcss\\bundle\\Book_Store.styles.css",
       "SourceId": "Book_Store",
       "SourceType": "Computed",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\obj\\Debug\\net6.0\\scopedcss\\bundle\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\obj\\Debug\\net6.0\\scopedcss\\bundle\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "Book_Store.styles.css",
       "AssetKind": "All",
@@ -31,13 +31,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\obj\\Debug\\net6.0\\scopedcss\\bundle\\Book_Store.styles.css"
+      "OriginalItemSpec": "E:\\hequantri\\sanpham\\Book_Store\\obj\\Debug\\net6.0\\scopedcss\\bundle\\Book_Store.styles.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\Book_Store.bundle.scp.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\Book_Store.bundle.scp.css",
       "SourceId": "Book_Store",
       "SourceType": "Computed",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "Book_Store.bundle.scp.css",
       "AssetKind": "All",
@@ -48,13 +48,13 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\Book_Store.bundle.scp.css"
+      "OriginalItemSpec": "E:\\hequantri\\sanpham\\Book_Store\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\Book_Store.bundle.scp.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\css\\site.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\css\\site.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -68,10 +68,10 @@
       "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\favicon.ico",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\favicon.ico",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -85,10 +85,10 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\banner1.jpeg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\banner1.jpeg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/banner1.jpeg",
       "AssetKind": "All",
@@ -102,10 +102,10 @@
       "OriginalItemSpec": "wwwroot\\images\\banner1.jpeg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\banner1.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\banner1.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/banner1.jpg",
       "AssetKind": "All",
@@ -119,10 +119,10 @@
       "OriginalItemSpec": "wwwroot\\images\\banner1.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\banner2.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\banner2.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/banner2.jpg",
       "AssetKind": "All",
@@ -136,10 +136,10 @@
       "OriginalItemSpec": "wwwroot\\images\\banner2.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\banner3.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\banner3.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/banner3.jpg",
       "AssetKind": "All",
@@ -153,10 +153,10 @@
       "OriginalItemSpec": "wwwroot\\images\\banner3.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book1.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book1.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book1.jpg",
       "AssetKind": "All",
@@ -170,10 +170,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book1.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book10.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book10.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book10.jpg",
       "AssetKind": "All",
@@ -187,10 +187,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book10.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book11.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book11.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book11.jpg",
       "AssetKind": "All",
@@ -204,10 +204,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book11.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book12.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book12.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book12.jpg",
       "AssetKind": "All",
@@ -221,10 +221,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book12.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book13.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book13.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book13.jpg",
       "AssetKind": "All",
@@ -238,10 +238,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book13.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book14.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book14.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book14.jpg",
       "AssetKind": "All",
@@ -255,10 +255,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book14.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book2.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book2.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book2.jpg",
       "AssetKind": "All",
@@ -272,10 +272,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book2.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book3.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book3.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book3.jpg",
       "AssetKind": "All",
@@ -289,10 +289,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book3.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book4.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book4.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book4.jpg",
       "AssetKind": "All",
@@ -306,10 +306,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book4.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book5.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book5.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book5.jpg",
       "AssetKind": "All",
@@ -323,10 +323,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book5.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book6.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book6.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book6.jpg",
       "AssetKind": "All",
@@ -340,10 +340,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book6.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book7.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book7.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book7.jpg",
       "AssetKind": "All",
@@ -357,10 +357,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book7.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book8.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book8.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book8.jpg",
       "AssetKind": "All",
@@ -374,10 +374,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book8.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\book9.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\book9.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/book9.jpg",
       "AssetKind": "All",
@@ -391,10 +391,10 @@
       "OriginalItemSpec": "wwwroot\\images\\book9.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\gift1.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\gift1.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/gift1.jpg",
       "AssetKind": "All",
@@ -408,10 +408,10 @@
       "OriginalItemSpec": "wwwroot\\images\\gift1.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\gift2.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\gift2.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/gift2.jpg",
       "AssetKind": "All",
@@ -425,10 +425,10 @@
       "OriginalItemSpec": "wwwroot\\images\\gift2.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\gift3.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\gift3.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/gift3.jpg",
       "AssetKind": "All",
@@ -442,10 +442,10 @@
       "OriginalItemSpec": "wwwroot\\images\\gift3.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\gift4.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\gift4.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/gift4.jpg",
       "AssetKind": "All",
@@ -459,10 +459,10 @@
       "OriginalItemSpec": "wwwroot\\images\\gift4.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\gift5.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\gift5.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/gift5.jpg",
       "AssetKind": "All",
@@ -476,10 +476,10 @@
       "OriginalItemSpec": "wwwroot\\images\\gift5.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\gift6.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\gift6.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/gift6.jpg",
       "AssetKind": "All",
@@ -493,10 +493,10 @@
       "OriginalItemSpec": "wwwroot\\images\\gift6.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\icon-book.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\icon-book.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/icon-book.jpg",
       "AssetKind": "All",
@@ -510,10 +510,10 @@
       "OriginalItemSpec": "wwwroot\\images\\icon-book.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\icon-gift.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\icon-gift.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/icon-gift.jpg",
       "AssetKind": "All",
@@ -527,10 +527,10 @@
       "OriginalItemSpec": "wwwroot\\images\\icon-gift.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\icon-order.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\icon-order.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/icon-order.jpg",
       "AssetKind": "All",
@@ -544,10 +544,10 @@
       "OriginalItemSpec": "wwwroot\\images\\icon-order.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\icon-sale.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\icon-sale.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/icon-sale.jpg",
       "AssetKind": "All",
@@ -561,10 +561,10 @@
       "OriginalItemSpec": "wwwroot\\images\\icon-sale.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\icon-vpp.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\icon-vpp.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/icon-vpp.jpg",
       "AssetKind": "All",
@@ -578,10 +578,10 @@
       "OriginalItemSpec": "wwwroot\\images\\icon-vpp.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\photo-1512820790803-83ca734da794.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\photo-1512820790803-83ca734da794.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/photo-1512820790803-83ca734da794.jpg",
       "AssetKind": "All",
@@ -595,10 +595,10 @@
       "OriginalItemSpec": "wwwroot\\images\\photo-1512820790803-83ca734da794.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\photo-1524995997946-a1c2e315a42f.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\photo-1524995997946-a1c2e315a42f.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/photo-1524995997946-a1c2e315a42f.jpg",
       "AssetKind": "All",
@@ -612,10 +612,10 @@
       "OriginalItemSpec": "wwwroot\\images\\photo-1524995997946-a1c2e315a42f.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery1.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\stationery1.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/stationery1.jpg",
       "AssetKind": "All",
@@ -629,10 +629,10 @@
       "OriginalItemSpec": "wwwroot\\images\\stationery1.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery2.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\stationery2.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/stationery2.jpg",
       "AssetKind": "All",
@@ -646,10 +646,10 @@
       "OriginalItemSpec": "wwwroot\\images\\stationery2.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery3.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\stationery3.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/stationery3.jpg",
       "AssetKind": "All",
@@ -663,10 +663,10 @@
       "OriginalItemSpec": "wwwroot\\images\\stationery3.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery4.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\stationery4.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/stationery4.jpg",
       "AssetKind": "All",
@@ -680,10 +680,10 @@
       "OriginalItemSpec": "wwwroot\\images\\stationery4.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery5.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\stationery5.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/stationery5.jpg",
       "AssetKind": "All",
@@ -697,10 +697,10 @@
       "OriginalItemSpec": "wwwroot\\images\\stationery5.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery6.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\stationery6.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/stationery6.jpg",
       "AssetKind": "All",
@@ -714,10 +714,10 @@
       "OriginalItemSpec": "wwwroot\\images\\stationery6.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\stationery7.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\stationery7.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/stationery7.jpg",
       "AssetKind": "All",
@@ -731,10 +731,10 @@
       "OriginalItemSpec": "wwwroot\\images\\stationery7.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\toy1.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\toy1.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/toy1.jpg",
       "AssetKind": "All",
@@ -748,10 +748,10 @@
       "OriginalItemSpec": "wwwroot\\images\\toy1.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\toy2.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\toy2.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/toy2.jpg",
       "AssetKind": "All",
@@ -765,10 +765,10 @@
       "OriginalItemSpec": "wwwroot\\images\\toy2.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\toy3.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\toy3.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/toy3.jpg",
       "AssetKind": "All",
@@ -782,10 +782,10 @@
       "OriginalItemSpec": "wwwroot\\images\\toy3.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\toy4.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\toy4.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/toy4.jpg",
       "AssetKind": "All",
@@ -799,10 +799,10 @@
       "OriginalItemSpec": "wwwroot\\images\\toy4.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\toy5.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\toy5.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/toy5.jpg",
       "AssetKind": "All",
@@ -816,10 +816,10 @@
       "OriginalItemSpec": "wwwroot\\images\\toy5.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\images\\toy6.jpg",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\images\\toy6.jpg",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "images/toy6.jpg",
       "AssetKind": "All",
@@ -833,10 +833,10 @@
       "OriginalItemSpec": "wwwroot\\images\\toy6.jpg"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\js\\site.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\js\\site.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -850,10 +850,10 @@
       "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -867,10 +867,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -884,10 +884,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -901,10 +901,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -918,10 +918,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -935,10 +935,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -952,10 +952,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -969,10 +969,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -986,10 +986,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -1003,10 +1003,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -1020,10 +1020,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -1037,10 +1037,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -1054,10 +1054,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -1071,10 +1071,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -1088,10 +1088,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -1105,10 +1105,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -1122,10 +1122,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -1139,10 +1139,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -1156,10 +1156,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -1173,10 +1173,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -1190,10 +1190,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -1207,10 +1207,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -1224,10 +1224,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -1241,10 +1241,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -1258,10 +1258,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css",
       "AssetKind": "All",
@@ -1275,10 +1275,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -1292,10 +1292,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -1309,10 +1309,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -1326,10 +1326,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -1343,10 +1343,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -1360,10 +1360,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -1377,10 +1377,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -1394,10 +1394,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -1411,10 +1411,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -1428,10 +1428,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -1445,10 +1445,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -1462,10 +1462,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -1479,10 +1479,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -1496,10 +1496,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -1513,10 +1513,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -1530,10 +1530,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js",
       "AssetKind": "All",
@@ -1547,10 +1547,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -1564,10 +1564,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -1581,10 +1581,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -1598,10 +1598,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\bootstrap\\LICENSE",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -1615,10 +1615,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -1632,10 +1632,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -1649,10 +1649,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",
@@ -1666,10 +1666,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.js",
       "AssetKind": "All",
@@ -1683,10 +1683,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min.js",
       "AssetKind": "All",
@@ -1700,10 +1700,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.js",
       "AssetKind": "All",
@@ -1717,10 +1717,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min.js",
       "AssetKind": "All",
@@ -1734,10 +1734,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -1751,10 +1751,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery/dist/jquery.js",
       "AssetKind": "All",
@@ -1768,10 +1768,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery/dist/jquery.min.js",
       "AssetKind": "All",
@@ -1785,10 +1785,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery/dist/jquery.min.map",
       "AssetKind": "All",
@@ -1802,10 +1802,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
-      "Identity": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "Identity": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "SourceId": "Book_Store",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Book_Store\\Book_Store-1757b35416d2886a247653c7747cd41cc67317e5\\wwwroot\\",
+      "ContentRoot": "E:\\hequantri\\sanpham\\Book_Store\\wwwroot\\",
       "BasePath": "_content/Book_Store",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",

@@ -1,68 +1,72 @@
 @model List<Book_Store.Models.SanPham>
 
-<div class="container mt-4">
-    <h3>Danh mục sản phẩm</h3>
+@{
+    ViewData["Title"] = ViewBag.CategoryName ?? "Danh mục";
+}
 
-    <div class="row">
+<section class="catalog-hero">
+    <div>
+        <span class="section-kicker">Danh muc</span>
+        <h1>@(ViewBag.CategoryName ?? "Tat ca san pham")</h1>
+        <p>Trinh bay theo dang ke hang de nguoi mua de chon sach, van phong pham va qua tang nhu khi di nha sach thuc te.</p>
+    </div>
+    <a href="/SanPham" class="btn btn-outline-warm">Xem toan bo cua hang</a>
+</section>
+
+@if (!Model.Any())
+{
+    <div class="empty-state">
+        <h3>Danh muc nay chua co san pham</h3>
+        <p>Thu xem cac khu vuc khac hoac quay lai trang chu de chon nhanh hon.</p>
+    </div>
+}
+else
+{
+    <div class="row g-4">
         @foreach (var item in Model)
         {
-            <div class="col-md-3 mb-4">
-                <div class="card h-100">
-
-                    <img src="~/images/@item.HinhAnh"
-                         class="card-img-top product-img"
-                         alt="@item.TenSP"
-                         onerror="this.src='/images/default.jpg'" />
-
-                    <div class="card-body d-flex flex-column">
-
-                        <h6>@item.TenSP</h6>
-
-                        <p class="text-danger fw-bold">
-                            @item.Gia.ToString("N0") đ
-                        </p>
-
-                        <!-- ✅ NÚT ĐÃ SỬA -->
-                        <button class="btn btn-primary"
-                                onclick="addToCart('@item.MaSP')">
-                            Thêm vào giỏ hàng
-                        </button>
-
+            <div class="col-sm-6 col-lg-3">
+                <article class="product-card">
+                    <div class="product-cover">
+                        <img src="~/images/@(item.HinhAnh ?? "book2.jpg")"
+                             class="product-img"
+                             alt="@item.TenSP"
+                             onerror="this.src='/images/book2.jpg'" />
                     </div>
-                </div>
+                    <div class="product-content">
+                        <p class="product-meta">Ma loai: @item.MaLoaiSP</p>
+                        <h3>@item.TenSP</h3>
+                        <p class="product-price">@item.Gia.ToString("N0") đ</p>
+                        <button class="btn btn-warm w-100" onclick="addToCart('@item.MaSP')">Them vao gio</button>
+                    </div>
+                </article>
             </div>
         }
     </div>
-</div>
+}
 
-<!-- ✅ JS ĐỂ NGOÀI FOREACH -->
-<script>
-    function addToCart(id) {
-        fetch('/Cart/AddToCart?id=' + id)
-            .then(response => {
-                if (response.ok) {
-                    showToast("✅ Đã thêm vào giỏ hàng");
-                }
-            });
-    }
+@section Scripts {
+    <script>
+        function addToCart(id) {
+            fetch('/Cart/AddToCart?id=' + id)
+                .then(response => {
+                    if (response.ok) {
+                        showToast('Da them vao gio hang');
+                    }
+                });
+        }
 
-    function showToast(message) {
-        let toast = document.createElement("div");
-        toast.innerText = message;
+        function showToast(message) {
+            const toast = document.createElement('div');
+            toast.className = 'floating-toast';
+            toast.textContent = message;
+            document.body.appendChild(toast);
 
-        toast.style.position = "fixed";
-        toast.style.top = "20px";
-        toast.style.right = "20px";
-        toast.style.background = "#28a745";
-        toast.style.color = "white";
-        toast.style.padding = "10px 20px";
-        toast.style.borderRadius = "5px";
-        toast.style.zIndex = "9999";
-
-        document.body.appendChild(toast);
-
-        setTimeout(() => {
-            toast.remove();
-        }, 2000);
-    }
-</script>
+            setTimeout(() => toast.classList.add('show'), 10);
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => toast.remove(), 300);
+            }, 1800);
+        }
+    </script>
+}

@@ -1,111 +1,154 @@
-﻿@model List<Book_Store.Models.SanPham>
+@model List<Book_Store.Models.SanPham>
 
 @{
     ViewData["Title"] = "Trang chủ";
 }
 
-<!-- BANNER -->
-<div class="container mt-3">
-    <div class="row g-3">
-
-        <div class="col-md-8">
-            <div class="banner-hover">
-                <img src="~/images/banner1.jpeg" class="img-fluid rounded banner-left" />
-            </div>
+<section class="hero-section">
+    <div class="hero-copy">
+        <span class="section-kicker">Khong gian nha sach</span>
+        <h1>Noi ban co the tim mot cuon sach hay va muon dung lai lau hon.</h1>
+        <p>Tong hop sach ban chay, van phong pham gon dep, qua tang theo mua va nhung goi y cho tung do tuoi trong mot giao dien am ap hon.</p>
+        <div class="hero-actions">
+            <a href="/SanPham" class="btn btn-warm">Kham pha ke sach</a>
+            <a href="/Home/Category/L03" class="btn btn-outline-warm">Ghe qua khu VPP</a>
         </div>
-
-        <div class="col-md-4 d-flex flex-column gap-3">
-            <div class="banner-hover">
-                <img src="~/images/banner2.jpg" class="img-fluid rounded banner-right" />
-            </div>
-            <div class="banner-hover">
-                <img src="~/images/banner3.jpg" class="img-fluid rounded banner-right" />
-            </div>
+        <div class="hero-highlights">
+            <div><strong>10K+</strong><span>Dau sach va san pham</span></div>
+            <div><strong>Goi qua</strong><span>Theo mua, sinh nhat, le tet</span></div>
+            <div><strong>Giao nhanh</strong><span>Noi thanh va dat hang online</span></div>
         </div>
-
     </div>
-</div>
 
-<!-- DANH MỤC -->
-<div class="container mt-4">
-    <div class="row text-center">
-
-        <div class="col-md-2">
-            <img src="~/images/icon-book.jpg" width="40"><br />
-            Sách mới
+    <div class="hero-media">
+        <div class="hero-main-card banner-hover">
+            <img src="~/images/banner1.jpeg" alt="Khong gian nha sach" class="hero-main-image" />
+            <div class="hero-overlay">
+                <span>Goc doc de chiu</span>
+                <strong>Bo suu tap sach moi ve hang tuan</strong>
+            </div>
         </div>
-
-        <div class="col-md-2">
-            <img src="~/images/icon-sale.jpg" width="40"><br />
-            Hot
+        <div class="hero-side-grid">
+            <div class="promo-tile banner-hover">
+                <img src="~/images/banner2.jpg" alt="Khuyen mai sach" />
+                <div class="promo-copy">
+                    <span>Uu dai theo mua</span>
+                    <strong>Goi qua va notebook</strong>
+                </div>
+            </div>
+            <div class="promo-tile banner-hover">
+                <img src="~/images/banner3.jpg" alt="Sach va qua tang" />
+                <div class="promo-copy">
+                    <span>Danh cho gia dinh</span>
+                    <strong>Sach thieu nhi va do choi giao duc</strong>
+                </div>
+            </div>
         </div>
-
-        <div class="col-md-2">
-            <img src="~/images/icon-sale.jpg" width="40"><br />
-            Sale
-        </div>
-
-        <div class="col-md-2">
-            <img src="~/images/icon-gift.jpg" width="40"><br />
-            Quà tặng
-        </div>
-
-        <div class="col-md-2">
-            <img src="~/images/icon-vpp.jpg" width="40"><br />
-            VPP
-        </div>
-
-        <div class="col-md-2">
-            <img src="~/images/icon-order.jpg" width="40"><br />
-            Đơn hàng
-        </div>
-
     </div>
-</div>
+</section>
 
-<!-- SẢN PHẨM -->
-<div class="container mt-5">
+<section class="service-strip">
+    <article>
+        <i class="fa-solid fa-store"></i>
+        <div>
+            <strong>Cam giac nhu vao nha sach</strong>
+            <span>Bo cuc theo khu vuc de tim san pham nhanh hon</span>
+        </div>
+    </article>
+    <article>
+        <i class="fa-solid fa-gift"></i>
+        <div>
+            <strong>Qua tang san co</strong>
+            <span>So tay, hop but, qua luu niem va set qua theo chu de</span>
+        </div>
+    </article>
+    <article>
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+            <strong>Dat nhanh, giao gon</strong>
+            <span>Them vao gio va xu ly don ngay tren he thong</span>
+        </div>
+    </article>
+</section>
 
-    @if (Context.Session.GetInt32("MaKH") == null)
-    {
-        <h4>🔥 Sách bán chạy</h4>
-    }
-    else
-    {
-        <h4>🔥 Sách bán chạy</h4> <!-- đã bỏ gợi ý -->
-    }
+<section class="feature-section">
+    <div class="section-heading">
+        <div>
+            <span class="section-kicker">Danh muc noi bat</span>
+            <h2>Chon nhanh theo khu vuc nhu trong nha sach</h2>
+        </div>
+    </div>
 
-    <div class="row">
+    <div class="category-tiles">
+        <a class="category-tile" href="/Home/Category/L01">
+            <img src="~/images/icon-book.jpg" alt="Sach moi" />
+            <div>
+                <strong>Sach tieng Viet</strong>
+                <span>Tieu thuyet, ky nang, thieu nhi</span>
+            </div>
+        </a>
+        <a class="category-tile" href="/Home/Category/L02">
+            <img src="~/images/icon-sale.jpg" alt="Foreign books" />
+            <div>
+                <strong>Foreign Books</strong>
+                <span>Artbook, fiction, self-help</span>
+            </div>
+        </a>
+        <a class="category-tile" href="/Home/Category/L03">
+            <img src="~/images/icon-vpp.jpg" alt="Van phong pham" />
+            <div>
+                <strong>Van phong pham</strong>
+                <span>But viet, so tay, dung cu hoc tap</span>
+            </div>
+        </a>
+        <a class="category-tile" href="/Home/Category/L05">
+            <img src="~/images/icon-gift.jpg" alt="Qua tang" />
+            <div>
+                <strong>Qua tang</strong>
+                <span>Vat pham xinh, de trung bay va tang ban</span>
+            </div>
+        </a>
+    </div>
+</section>
+
+<section class="product-section">
+    <div class="section-heading">
+        <div>
+            <span class="section-kicker">Ke sach duoc chon</span>
+            <h2>Sach ban chay va san pham duoc xem nhieu</h2>
+        </div>
+        <a href="/SanPham" class="section-link">Xem tat ca</a>
+    </div>
+
+    <div class="row g-4">
         @foreach (var item in Model)
         {
-            <div class="col-md-3 mb-4">
-                <div class="card product-hover">
-
-                    <img src="~/images/@(item.HinhAnh ?? "default.jpg")"
-                         class="card-img-top product-img"
-                         onerror="this.src='/images/default.jpg'" />
-
-                    <div class="card-body text-center">
-                        <h6>@(item.TenSP ?? "Không có tên")</h6>
-
-                        <p class="text-danger">
-                            @String.Format("{0:N0}", item.Gia) đ
-                        </p>
-
-                        <a href="@Url.Action("AddToCart", "Cart", new { id = item.MaSP })"
-                           class="btn btn-primary w-100">
-                            Thêm vào giỏ hàng
+            <div class="col-sm-6 col-lg-3">
+                <article class="product-card">
+                    <div class="product-cover">
+                        <img src="~/images/@(item.HinhAnh ?? "book1.jpg")"
+                             alt="@item.TenSP"
+                             class="product-img"
+                             onerror="this.src='/images/book1.jpg'" />
+                        <span class="product-badge">Ban chay</span>
+                    </div>
+                    <div class="product-content">
+                        <p class="product-meta">Ke sach noi bat</p>
+                        <h3>@(item.TenSP ?? "San pham dang cap nhat")</h3>
+                        <p class="product-price">@String.Format("{0:N0}", item.Gia) đ</p>
+                        <a href="@Url.Action("AddToCart", "Cart", new { id = item.MaSP })" class="btn btn-warm w-100">
+                            Them vao gio
                         </a>
                     </div>
-                </div>
+                </article>
             </div>
         }
     </div>
-</div>
+</section>
 
 @if (TempData["Success"] != null)
 {
-    <div class="alert alert-success">
+    <div class="alert alert-success mt-4 rounded-4 border-0 shadow-sm">
         @TempData["Success"]
     </div>
 }
